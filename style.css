@@ -1,0 +1,203 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* 🌌 ФОН САЙТА */
+body{
+    background:#4c1d95;
+    color:white;
+}
+
+/* 🔝 ШАПКА */
+header{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(180deg,#5b21b6,#4c1d95);
+}
+
+header h1{
+    font-size:52px;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#ddd;
+    margin-bottom:20px;
+}
+
+/* 🔘 КНОПКА */
+.btn{
+    display:inline-block;
+    padding:12px 28px;
+    background:#7c3aed;
+    color:white;
+    text-decoration:none;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    background:#8b5cf6;
+}
+
+/* 📌 МЕНЮ */
+nav{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:15px;
+    background:#2a145a;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#c4b5fd;
+}
+
+/* 📄 ОСНОВА */
+main{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+/* 🧩 СЕКЦИИ */
+section{
+    margin:40px 0;
+    padding:25px;
+    background:#2f2f38;
+    border-radius:15px;
+    transition:.5s;
+}
+
+/* 👤 БЛОК ОБО МНЕ */
+.about{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+/* 📸 ФОТО */
+.avatar{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #8b5cf6;
+    box-shadow:0 0 25px rgba(139,92,246,.5);
+    transition:.3s;
+}
+
+.avatar:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 40px rgba(139,92,246,.8);
+}
+
+/* 💼 КАРТОЧКИ */
+.card{
+    background:#3a3a44;
+    padding:15px;
+    margin-top:10px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* 💬 ОТЗЫВЫ */
+.review{
+    background:#3a3a44;
+    padding:15px;
+    margin-top:10px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.review:hover{
+    transform:scale(1.02);
+}
+
+/* 📞 TELEGRAM */
+.telegram{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 28px;
+    background:#7c3aed;
+    color:white;
+    text-decoration:none;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.telegram:hover{
+    background:#8b5cf6;
+    transform:scale(1.05);
+}
+
+/* 🔻 ФУТЕР */
+footer{
+    text-align:center;
+    padding:30px;
+    color:#ccc;
+}
+
+/* 📱 МОБИЛКА */
+@media(max-width:768px){
+
+.about{
+    flex-direction:column;
+    text-align:center;
+}
+
+nav{
+    flex-wrap:wrap;
+}
+
+}
+.yt-link{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 18px;
+    background:#ff0000;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+.yt-link:hover{
+    background:#cc0000;
+    transform:scale(1.05);
+}
+.tg-link{
+    display:inline-block;
+    margin-top:10px;
+    padding:12px 20px;
+    background:#229ED9;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.tg-link:hover{
+    background:#1b85b8;
+    transform:scale(1.05);
+}
